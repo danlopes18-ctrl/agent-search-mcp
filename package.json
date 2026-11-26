@@ -1,0 +1,27 @@
+{
+  "name": "agent-search-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js 22+ MCP server & CLI for Cloudflare Search for Agents (/.well-known/search, RFC 10008 HTTP QUERY), Accept: text/markdown token savings, and 4-Tier Cascade Discovery BM25 search.",
+  "bin": {
+    "agent-search-mcp": "./server.mjs",
+    "agent-search": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/verify_mcp.mjs"
+  },
+  "keywords": [
+    "cloudflare",
+    "mcp",
+    "ai-agents",
+    "search-for-agents",
+    "llms-txt",
+    "markdown",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
