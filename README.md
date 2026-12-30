@@ -3,6 +3,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](./LICENSE)
 [![Zero npm Dependencies](https://img.shields.io/badge/npm_dependencies-0-38BDF8?style=for-the-badge)](#quickstart)
 [![Node.js 22+](https://img.shields.io/badge/Node.js-20%2B%20%2F%2022%2B-34D399?style=for-the-badge)](#quickstart)
+[![Glama MCP Server](https://glama.ai/mcp/servers/danlopes18-ctrl/agent-search-mcp/badges/score.svg)](https://glama.ai/mcp/servers/danlopes18-ctrl/agent-search-mcp)
+
+<a href="https://glama.ai/mcp/servers/danlopes18-ctrl/agent-search-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/danlopes18-ctrl/agent-search-mcp/badge" alt="agent-search-mcp MCP server" />
+</a>
+
+Browse the tool schemas, check the quality score, or test this server online via the [Glama MCP Server Listing](https://glama.ai/mcp/servers/danlopes18-ctrl/agent-search-mcp) and [MCP Inspector](https://glama.ai/mcp/inspector).
 
 **A zero-dependency Model Context Protocol (MCP) server & CLI for auditing and querying websites via Cloudflare Search for Agents (`/.well-known/search`), RFC 10008 `HTTP QUERY`, `Accept: text/markdown`, `/llms.txt`, and 4-Tier Cascade Discovery BM25 search.**
 
@@ -79,8 +86,10 @@ Upgrade to **[Cloudflare Agent-Ready & Search Guardrails Kit ($29 · Commercial 
 
 ---
 
-## Hosted API & Bulk Cloud Scraping Options
+## Hosted API, Remote MCP & Bulk Cloud Scraping Options
 
-- **Sub-Second Managed REST Edge API (`/v1/agent-readiness` & `/v1/agent-search` — Free Tier + Pro):** https://api.market/store/danlopes18/edge-web-intel-api
+- **Hosted Remote MCP Server (Free Tier + Pro/Ultra on MCPize):** https://mcpize.com/mcp/edge-web-intel-api
+- **Managed REST Edge API on RapidAPI Hub (`/v1/agent-readiness` & `/v1/agent-search` — Free + Pro/Ultra/Mega):** https://rapidapi.com/danlopes18ctrl/api/edge-web-intelligence-ai-agent-search-api
+- **Managed REST Edge API on API.market:** https://api.market/store/danlopes18/edge-web-intel-api
 - **Bulk Apify Store Pay-per-Event Actors (`danlopes18`):** https://apify.com/danlopes18
 - **All Zero-Dependency AI DevTools & Guides:** https://danlopes18-ctrl.github.io/
